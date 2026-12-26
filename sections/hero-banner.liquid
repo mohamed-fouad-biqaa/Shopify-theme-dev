@@ -1,0 +1,28 @@
+<div class="banner">
+    {{ "hero-apparel-1" | placeholder_svg_tag: "Hero Apparel 1" }}
+</div>  
+
+{% schema %}
+{
+    "name": "Hero banner",
+    "settings": [
+        {
+            "type": "text",
+            "id": "banner_title",
+            "label": "Banner Title",
+            "default": "Welcome to Our Store"
+        },
+        {
+            "type": "textarea",
+            "id": "banner_description",
+            "label": "Banner Description",
+            "default": "Discover our latest products and collections."
+        }
+    ],
+    "presets": [
+        {
+            "name": "Herro banner"
+        }
+    ]
+}   
+{% endschema %} 
