@@ -1,0 +1,98 @@
+/* ============================================================
+   base.css — created in Lesson 8
+   Foundational stylesheet: theme resets + utility classes.
+   Loaded in layout/theme.liquid via:
+   {{ 'base.css' | asset_url | stylesheet_tag }}
+   ============================================================ */
+
+/* ---------- Reset ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 100%; /* 1rem = 16px */
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  /* NOTE: exact hex was not clearly audible in the video
+     (spoken as "1A1A..."). #1a1a1a is the near-black used here. */
+  color: #1a1a1a;
+  font-family: var(--body-font);
+  font-size: var(--font-size-base);
+  /* NOTE: exact line-height value was not clearly audible.
+     1.5 is the standard value used here. */
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading-font);
+}
+
+img,
+svg,
+picture,
+video,
+iframe,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+svg {
+  width: 100%;
+  height: auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* ---------- Utility Classes ---------- */
+
+.page-width {
+  width: 100%;
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding-inline: var(--page-padding-mobile);
+}
+
+.page-width--full {
+  max-width: none;
+}
+
+@media (min-width: 46.875em) {
+  /* 750px */
+  .page-width {
+    padding-inline: var(--page-padding-desktop);
+  }
+}

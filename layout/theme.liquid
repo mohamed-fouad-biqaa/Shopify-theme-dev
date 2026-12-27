@@ -4,6 +4,19 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Playground</title>
+        <style>
+        :root {
+            --color-background: {{ settings.color_background }};
+            --color-foreground: {{ settings.color_foreground }};
+            --color-button: {{ settings.color_button }};
+            --color-button-text: #ffffff;
+            --font-body: {{ settings.type_body_font.family }}, sans-serif;
+            --font-heading: {{ settings.type_header_font.family }}, sans-serif;
+            --page-width: {{ settings.page_width }}px;
+            --button-radius: 4px;
+        }
+        </style>
+        {{ 'base.css' | asset_url | stylesheet_tag }}
         {% render 'theme-variables' %}
         {{ content_for_header }}
     </head>
