@@ -1,16 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
-    "sections": {
-        "main": {
-            "type": "header",
-            "settings": {}
-        },
-        "hero-banner": {
-            "type": "hero-banner",
-            "settings": {}
-        }
+  "sections": {
+    "main": {
+      "type": "header",
+      "settings": {}
     },
-    "order": [
-        "header",
-        "hero-banner"
-    ]
+    "hero-banner": {
+      "type": "hero-banner",
+      "settings": {
+        "banner_title": "Welcome to Our Store !!",
+        "banner_description": "Discover our latest products and collections."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero-banner"
+  ]
 }

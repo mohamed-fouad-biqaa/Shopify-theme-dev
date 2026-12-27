@@ -8,11 +8,11 @@
     </head>
     <body>
         <header>
-            <p>This is a sample Shopify theme playground.</p>
+            {% section 'header-group' %}
         </header>
         <main>{{ content_for_layout }}</main>
         <footer >
-            <p>&copy; 2024 My Shopify Theme. All rights reserved.</p>   
+            {% section 'footer-group' %}
         </footer>
     </body>
 </html>
